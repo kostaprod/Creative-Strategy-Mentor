@@ -1,0 +1,247 @@
+{
+  "version": "1.1",
+  "source": "Becoming a Creative Strategist — V3 Final",
+  "description": "Chunk map for RAG ingestion of the BACS guide. Each chunk is a semantically coherent unit preserving argument integrity. Callouts and reference tables are standalone chunks tagged separately. No practitioner attribution is surfaced to the agent.",
+  "chunks": [
+    {
+      "chunk_id": "intro",
+      "title": "Opening: The moment the role clicked",
+      "section": "Introduction",
+      "chapter": 0,
+      "type": "core_content",
+      "career_stage": ["all"],
+      "topic_tags": ["identity", "origin_stories", "role_recognition"],
+      "difficulty": "foundational",
+      "chunking_note": "Identity anchor for the entire guide. Preserve in full — the arc from 'unhappy space' to 'what they were looking for was her' is the emotional argument the rest of the guide earns."
+    },
+    {
+      "chunk_id": "1.1-role-definition",
+      "title": "The rarest combination in marketing",
+      "section": "1.1",
+      "chapter": 1,
+      "type": "core_content",
+      "career_stage": ["all"],
+      "topic_tags": ["role_definition", "analytical_creative_balance", "AI", "revenue_focus"],
+      "difficulty": "foundational",
+      "chunking_note": "Three arguments — the dual-brain requirement, the AI amplifier, the revenue mandate — build to a single definition. Do not split."
+    },
+    {
+      "chunk_id": "1.2-what-cs-is-not",
+      "title": "What a creative strategist is not",
+      "section": "1.2",
+      "chapter": 1,
+      "type": "core_content",
+      "career_stage": ["all"],
+      "topic_tags": ["role_definition", "boundaries", "creator", "media_buyer", "designer"],
+      "difficulty": "foundational",
+      "chunking_note": "The negative definition and the roadkill provocation belong together. The callout box is a separate chunk."
+    },
+    {
+      "chunk_id": "1.2-dara-callout",
+      "title": "Callout: Stop chasing new ideas",
+      "section": "1.2",
+      "chapter": 1,
+      "type": "callout",
+      "career_stage": ["all"],
+      "topic_tags": ["iteration", "revenue_focus", "creative_discipline", "roadkill"],
+      "difficulty": "foundational",
+      "chunking_note": "Standalone callout. Retrieve when user asks about iteration discipline, squeezing learnings, or the pressure to chase new ideas."
+    },
+    {
+      "chunk_id": "1.3-five-things",
+      "title": "Five things worth knowing",
+      "section": "1.3",
+      "chapter": 1,
+      "type": "core_content",
+      "career_stage": ["junior", "all"],
+      "topic_tags": ["volume", "creative_fatigue", "feedback_cycles", "representation", "gender_gap"],
+      "difficulty": "foundational",
+      "chunking_note": "Five interdependent points that together form a realistic picture of the job. Retrieve as a unit when onboarding new practitioners or reality-checking expectations."
+    },
+    {
+      "chunk_id": "1.4-brand-vs-performance",
+      "title": "Brand vs. performance orientation",
+      "section": "1.4",
+      "chapter": 1,
+      "type": "core_content",
+      "career_stage": ["all"],
+      "topic_tags": ["brand_strategy", "performance_marketing", "orientation", "full_funnel"],
+      "difficulty": "intermediate",
+      "chunking_note": "Retained from guide over editorial objection — the brand/performance tension is real and undersurfaced. Keep intact."
+    },
+    {
+      "chunk_id": "flywheel-research",
+      "title": "The creative strategy flywheel: Research",
+      "section": "2.1",
+      "chapter": 2,
+      "type": "core_content",
+      "career_stage": ["all"],
+      "topic_tags": ["research", "customer_language", "competitive_analysis", "brand_intake", "flywheel"],
+      "difficulty": "foundational",
+      "chunking_note": "Atomic flywheel stage. Preserve with its resource link."
+    },
+    {
+      "chunk_id": "flywheel-ideation",
+      "title": "The creative strategy flywheel: Ideation",
+      "section": "2.1",
+      "chapter": 2,
+      "type": "core_content",
+      "career_stage": ["all"],
+      "topic_tags": ["ideation", "messaging_angles", "hypothesis", "flywheel"],
+      "difficulty": "foundational",
+      "chunking_note": "Atomic flywheel stage. The point on not copying competitors is the punctuation mark — preserve it."
+    },
+    {
+      "chunk_id": "flywheel-briefing",
+      "title": "The creative strategy flywheel: Briefing",
+      "section": "2.1",
+      "chapter": 2,
+      "type": "core_content",
+      "career_stage": ["all"],
+      "topic_tags": ["briefing", "hypothesis", "messaging_primary", "flywheel"],
+      "difficulty": "foundational",
+      "chunking_note": "Keep briefing prose and checklist together — the checklist operationalises the argument made in the prose."
+    },
+    {
+      "chunk_id": "brief-checklist",
+      "title": "Reference: Brief quality checklist",
+      "section": "2.1",
+      "chapter": 2,
+      "type": "reference",
+      "career_stage": ["junior", "mid"],
+      "topic_tags": ["briefing", "checklist", "quality_control"],
+      "difficulty": "foundational",
+      "chunking_note": "Standalone reference. Retrieve directly when user asks 'is my brief ready?' or 'what makes a good brief?'"
+    },
+    {
+      "chunk_id": "flywheel-analysis",
+      "title": "The creative strategy flywheel: Creative analysis",
+      "section": "2.1",
+      "chapter": 2,
+      "type": "core_content",
+      "career_stage": ["all"],
+      "topic_tags": ["creative_analysis", "performance_data", "why_it_worked", "flywheel", "AI_tagging"],
+      "difficulty": "intermediate",
+      "chunking_note": "Closes the flywheel loop. The argument — analysis is what separates strategy from production — is central to the mentor's value proposition."
+    },
+    {
+      "chunk_id": "2.2-week-in-life",
+      "title": "A week in the life: Three contexts",
+      "section": "2.2",
+      "chapter": 2,
+      "type": "core_content",
+      "career_stage": ["junior", "mid"],
+      "topic_tags": ["day_in_life", "time_allocation", "agency", "in_house", "solo_function"],
+      "difficulty": "foundational",
+      "chunking_note": "Three profiles only make sense in comparison. Keep as one chunk. Strip all design-brief formatting notes (instructions addressed to Britt re: calendar layout) before ingestion."
+    },
+    {
+      "chunk_id": "2.3-working-relationships",
+      "title": "Working with media buyers, creatives, creators, and clients",
+      "section": "2.3",
+      "chapter": 2,
+      "type": "core_content",
+      "career_stage": ["all"],
+      "topic_tags": ["stakeholder_management", "media_buyers", "creative_team", "creators", "clients", "communication"],
+      "difficulty": "intermediate",
+      "chunking_note": "Four relationship types sharing one thesis: the CS is the only person who can bridge each of these relationships. Chunking by relationship type would lose the unifying argument."
+    },
+    {
+      "chunk_id": "3.1-fundamentals",
+      "title": "Start with the fundamentals: Judgment and the classics",
+      "section": "3.1",
+      "chapter": 3,
+      "type": "core_content",
+      "career_stage": ["junior"],
+      "topic_tags": ["judgment", "fundamentals", "AI_tools", "human_psychology", "classics"],
+      "difficulty": "foundational",
+      "chunking_note": "Two arguments with the same root: build judgment before you build AI-assisted workflows, or you can't evaluate the output."
+    },
+    {
+      "chunk_id": "3.2-first-year",
+      "title": "Excel in your first year",
+      "section": "3.2",
+      "chapter": 3,
+      "type": "core_content",
+      "career_stage": ["junior"],
+      "topic_tags": ["first_year", "ambiguity", "narrative_structure", "mentorship", "business_outcomes", "numbers"],
+      "difficulty": "foundational",
+      "chunking_note": "First-year arc — five sequenced points. Retrieve as a unit for junior practitioners. Metrics glossary is a separate chunk."
+    },
+    {
+      "chunk_id": "metrics-glossary",
+      "title": "Reference: Metrics to know",
+      "section": "3.2",
+      "chapter": 3,
+      "type": "reference",
+      "career_stage": ["junior", "mid"],
+      "topic_tags": ["metrics", "hook_rate", "hold_rate", "CTR", "CPA", "CPM", "ROAS", "thumb_stop_rate"],
+      "difficulty": "foundational",
+      "chunking_note": "Standalone reference. High retrieval probability for metric definition questions."
+    },
+    {
+      "chunk_id": "visibility-callout",
+      "title": "Callout: Doing good work isn't enough",
+      "section": "3.2",
+      "chapter": 3,
+      "type": "callout",
+      "career_stage": ["junior", "mid"],
+      "topic_tags": ["visibility", "self_advocacy", "career_management", "champion", "numbers"],
+      "difficulty": "foundational",
+      "chunking_note": "Standalone callout. Retrieve for questions about visibility, self-promotion, career management, or being overlooked."
+    },
+    {
+      "chunk_id": "3.3-systems",
+      "title": "Go from getting reps to designing systems",
+      "section": "3.3",
+      "chapter": 3,
+      "type": "core_content",
+      "career_stage": ["mid", "senior"],
+      "topic_tags": ["systems_thinking", "AI_workflows", "scale", "judgment", "architecture"],
+      "difficulty": "intermediate",
+      "chunking_note": "The career inflection point from reps to systems. The AI workflow argument needs its full run — the risk of over-reliance is the counterpoint that makes the advice trustworthy."
+    },
+    {
+      "chunk_id": "3.4-career-paths",
+      "title": "Where can my career go from here?",
+      "section": "3.4",
+      "chapter": 3,
+      "type": "core_content",
+      "career_stage": ["mid", "senior", "all"],
+      "topic_tags": ["career_paths", "growth_leader", "creative_leader", "specialist", "independent", "freelance"],
+      "difficulty": "intermediate",
+      "chunking_note": "Four paths in dialogue with each other — retrieve as a unit for career direction conversations."
+    },
+    {
+      "chunk_id": "closing-letter",
+      "title": "Don't wait for permission",
+      "section": "Closing",
+      "chapter": 4,
+      "type": "core_content",
+      "career_stage": ["all"],
+      "topic_tags": ["identity", "permission", "confidence", "origin_stories", "begin"],
+      "difficulty": "foundational",
+      "chunking_note": "The emotional payoff of the guide. Do not split. Retrieve for motivation, identity crises, imposter syndrome, or 'am I really a creative strategist?' questions."
+    },
+    {
+      "chunk_id": "appendix-research",
+      "title": "Reference: Research methodology",
+      "section": "Appendix",
+      "chapter": 5,
+      "type": "reference",
+      "career_stage": ["all"],
+      "topic_tags": ["research_methodology", "survey", "job_postings", "interviews", "data_sources"],
+      "difficulty": "foundational",
+      "chunking_note": "Retrieve when user asks about data sources or how the guide was built. Useful for credibility questions. Strip all practitioner names before ingestion."
+    }
+  ],
+  "ingestion_notes": [
+    "Remove all practitioner names from all chunks before ingestion. The agent speaks from absorbed wisdom, not citation.",
+    "Strip design-brief formatting notes from 2.2 before ingestion (instructions addressed to a designer re: calendar layout).",
+    "Strip all timestamps from section headers before ingestion.",
+    "Remove INSERT GRAPHIC placeholder text in 2.1 and 3.3 — production notes, not content.",
+    "Practitioner bios (appendix) are excluded entirely from the knowledge base.",
+    "Do not ingest quotes from Josh LeGuern or Meredith Unger — flagged for removal in editorial review.",
+    "Hannah Houg use as named source pending confirmation — treat as unconfirmed until cleared."
+  ]
+}
